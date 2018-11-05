@@ -2,8 +2,8 @@
 * Implement oxAuth RP Interception Script Support 
     1. Clone oxAuth and study it's operating mechanism - done 100% 
     2. Make changes to oxAuth to support interception scripts. 
-       The only area which needs change at this level is org.xdi.oxauth.auth.AuthenticationFilter 
-       There will be little to no need to change org.xdi.oxauth.auth.Authenticator 
+       The only area which needs change at this level is `org.xdi.oxauth.auth.AuthenticationFilter` 
+       There will be little to no need to change `org.xdi.oxauth.auth.Authenticator` 
        The function(s) likely to be affected is (are):
        1. private void processPostAuth (line 279)
        2. private void processBasicAuth( line 198)
