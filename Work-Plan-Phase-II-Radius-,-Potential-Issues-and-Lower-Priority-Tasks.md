@@ -5,8 +5,9 @@
        The only area which needs change at this level is org.xdi.oxauth.auth.AuthenticationFilter 
        There will be little to no need to change org.xdi.oxauth.auth.Authenticator 
        The function(s) likely to be affected is (are):
-       1. hello
-       2. world
+       1. private void processPostAuth (line 279)
+       2. private void processBasicAuth( line 198)
+       3. public void doFilter (line 84)
     3. Based on the existing code in org.xdi.oxauth.auth.AuthenticationFilter , 
        implement RP Interception Script support while using a script name 
        as a parameter in the request.
